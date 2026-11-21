@@ -4,6 +4,7 @@ bibfile = "mechphys.json"
 +++
 
 <sim-wave1d>
+</sim-wave1d>
 
 <div>
 

@@ -5,6 +5,7 @@ bibfile = "mechphys.json"
 +++
 
 <sim-schrodinger3d>
+</sim-schrodinger3d>
 
 <div>
 

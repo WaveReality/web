@@ -5,6 +5,7 @@ bibfile = "mechphys.json"
 +++
 
 <sim-kgc>
+</sim-kgc>
 
 <div>
 
